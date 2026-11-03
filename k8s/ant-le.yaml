@@ -44,7 +44,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: website
-          image: ghcr.io/ant-le/ant-le@sha256:de92b351946c87940bf32f2833488acd485254c78a0e24afe2ef3ec7bbd27925
+          image: ghcr.io/ant-le/ant-le@sha256:f5b3196251684864df04979c1b4ec4acd385c230708604d7bb1cde8c6e8455f2
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
